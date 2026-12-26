@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NursingBob — نيرسنج بوب | شرح تمريضي بالعربي والإنجليزي</title>
+<meta name="description" content="NursingBob — شرح تمريضي بالعربي والإنجليزي، ببساطة ومن غير تعقيد. عناية مركزة ICU، طوارئ، مكافحة عدوى، ملفات PDF وسلاسل شرح بالفيديو.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0f172a;--muted:#475569;--bg:#f1f5f9;--card:#fff;--brand:#0369a1;--brand2:#0e7490;--radius:18px}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+a{text-decoration:none}
+.wrap{max-width:880px;margin:0 auto;padding:0 14px 40px}
+.hero{position:relative;border-radius:0 0 26px 26px;overflow:hidden;background:linear-gradient(135deg,#0c4a6e,#0369a1 55%,#0e7490);color:#fff;text-align:center}
+.hero img{width:100%;display:block;max-height:420px;object-fit:cover;object-position:center top}
+.hero-text{padding:22px 16px 26px;background:linear-gradient(180deg,rgba(12,74,110,.0),rgba(12,74,110,.25))}
+.hero h1{font-size:2rem;line-height:1.25}
+.hero .tagline{font-size:1.08rem;font-weight:600;margin-top:6px}
+.hero .rn{margin-top:8px;opacity:.95}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+.chips span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);padding:3px 12px;border-radius:999px;font-size:.9rem}
+.follow-btn{display:inline-block;margin-top:18px;background:#1877f2;color:#fff;font-weight:700;padding:12px 26px;border-radius:999px;font-size:1.05rem;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.follow-note{margin-top:8px;font-size:.92rem;opacity:.92}
+.socials{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 4px}
+.social{background:var(--card);border-radius:14px;padding:12px 6px;text-align:center;color:var(--ink);box-shadow:0 2px 8px rgba(15,23,42,.08);font-weight:700}
+.social small{display:block;color:var(--muted);font-weight:400;font-size:.8rem;direction:ltr}
+section{margin-top:30px}
+section>h2{font-size:1.45rem;margin-bottom:4px}
+section>.sub{color:var(--muted);margin-bottom:14px}
+.pdf-grid{display:grid;grid-template-columns:1fr;gap:14px}
+.pdf-card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 3px 12px rgba(15,23,42,.10)}
+.pdf-top{color:#fff;padding:18px;display:flex;align-items:center;gap:12px}
+.pdf-emoji{font-size:2.2rem}
+.pdf-en{font-weight:800;letter-spacing:1px}
+.pdf-body{padding:16px 18px 18px}
+.pdf-body h3{font-size:1.15rem}
+.pdf-body p{color:var(--muted);margin:4px 0 14px}
+.dl-btn{display:inline-block;background:#facc15;color:#422006;font-weight:800;padding:11px 22px;border-radius:999px}
+.series-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.series-card{border:0;cursor:pointer;color:#fff;text-align:right;font-family:inherit;border-radius:var(--radius);padding:18px 14px;display:flex;flex-direction:column;gap:4px;min-height:168px;box-shadow:0 3px 12px rgba(15,23,42,.16)}
+.series-card.wide{grid-column:span 2;min-height:130px}
+.s-emoji{font-size:2.4rem;line-height:1.1}
+.s-en{font-size:.72rem;font-weight:800;letter-spacing:1.2px;opacity:.9}
+.s-title{font-size:1.12rem;font-weight:800}
+.s-tag{font-size:.88rem;opacity:.94}
+.s-count{margin-top:auto;background:rgba(255,255,255,.22);align-self:flex-start;padding:2px 12px;border-radius:999px;font-size:.85rem;font-weight:700}
+#series-detail{display:none}
+.detail-banner{color:#fff;border-radius:var(--radius);padding:24px 18px;text-align:center}
+.detail-banner .s-emoji{font-size:3rem}
+.detail-banner h3{font-size:1.5rem}
+.back-btn{display:inline-block;margin:14px 0;background:var(--card);color:var(--brand);border:2px solid var(--brand);font-weight:800;padding:9px 20px;border-radius:999px;cursor:pointer;font-family:inherit;font-size:1rem}
+.episodes{display:flex;flex-direction:column;gap:10px}
+.episode{display:flex;align-items:center;gap:12px;background:var(--card);color:var(--ink);border-radius:14px;padding:13px 14px;box-shadow:0 2px 8px rgba(15,23,42,.08);font-weight:600}
+.ep-num{background:var(--brand);color:#fff;min-width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0}
+.ep-play{margin-inline-start:auto;color:var(--brand);font-size:1.25rem;flex-shrink:0}
+.about{background:var(--card);border-radius:var(--radius);padding:20px 18px;box-shadow:0 3px 12px rgba(15,23,42,.08)}
+.about h3{margin:14px 0 4px;color:var(--brand)}
+.about h3:first-of-type{margin-top:8px}
+.about p{color:#334155}
+.ad-slot{margin:26px 0;border:2px dashed #cbd5e1;border-radius:14px;padding:22px 12px;text-align:center;color:#94a3b8;background:#f8fafc;font-size:.9rem}
+footer{margin-top:36px;background:#0c4a6e;color:#e0f2fe;text-align:center;padding:26px 16px;border-radius:22px}
+footer .f-name{font-size:1.3rem;font-weight:800;color:#fff}
+footer nav{display:flex;gap:18px;justify-content:center;margin:12px 0;flex-wrap:wrap}
+footer nav a{color:#bae6fd;font-weight:700}
+@media(min-width:640px){.pdf-grid{grid-template-columns:1fr 1fr}.series-grid{grid-template-columns:repeat(3,1fr)}.series-card.wide{grid-column:span 3}.hero h1{font-size:2.6rem}}
+
+.articles-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.article-card{border-radius:var(--radius);padding:16px 18px;color:var(--ink);display:block;background-size:cover;background-position:center;border:2px solid rgba(255,255,255,.8);box-shadow:0 4px 14px rgba(15,23,42,.18)}
+.article-card h3{font-size:1.08rem;line-height:1.55;color:#0f172a;text-shadow:0 1px 0 rgba(255,255,255,.9),0 0 8px rgba(255,255,255,.65)}
+.article-card p{margin-top:4px;font-size:.95rem;color:#1e293b;font-weight:700;text-shadow:0 1px 0 rgba(255,255,255,.9),0 0 8px rgba(255,255,255,.65)}
+.bg-ventilator{background-image:linear-gradient(135deg,rgba(2,132,199,.40),rgba(125,211,252,.25)),url('article-bg/ventilator.jpg');border-color:#0284c7;box-shadow:0 4px 14px rgba(2,132,199,.35)}
+.bg-abg{background-image:linear-gradient(135deg,rgba(153,27,27,.40),rgba(252,165,165,.25)),url('article-bg/abg.jpg');border-color:#991b1b;box-shadow:0 4px 14px rgba(153,27,27,.35)}
+.bg-ecg{background-image:linear-gradient(135deg,rgba(190,24,93,.40),rgba(249,168,212,.25)),url('article-bg/ecg.jpg');border-color:#be185d;box-shadow:0 4px 14px rgba(190,24,93,.35)}
+.bg-defibrillation{background-image:linear-gradient(135deg,rgba(217,119,6,.40),rgba(253,224,71,.25)),url('article-bg/defibrillation.jpg');border-color:#d97706;box-shadow:0 4px 14px rgba(217,119,6,.35)}
+.bg-gcs{background-image:linear-gradient(135deg,rgba(109,40,217,.40),rgba(196,181,253,.25)),url('article-bg/gcs.jpg');border-color:#6d28d9;box-shadow:0 4px 14px rgba(109,40,217,.35)}
+.bg-pressure-ulcer{background-image:linear-gradient(135deg,rgba(194,65,12,.40),rgba(253,186,116,.25)),url('article-bg/pressure-ulcer.jpg');border-color:#c2410c;box-shadow:0 4px 14px rgba(194,65,12,.35)}
+.bg-hyperkalemia{background-image:linear-gradient(135deg,rgba(202,138,4,.40),rgba(254,240,138,.25)),url('article-bg/hyperkalemia.jpg');border-color:#ca8a04;box-shadow:0 4px 14px rgba(202,138,4,.35)}
+.bg-hand-hygiene{background-image:linear-gradient(135deg,rgba(22,163,74,.40),rgba(134,239,172,.25)),url('article-bg/hand-hygiene.jpg');border-color:#16a34a;box-shadow:0 4px 14px rgba(22,163,74,.35)}
+.bg-bls{background-image:linear-gradient(135deg,rgba(220,38,38,.40),rgba(254,202,202,.25)),url('article-bg/bls.jpg');border-color:#dc2626;box-shadow:0 4px 14px rgba(220,38,38,.35)}
+.bg-suctioning{background-image:linear-gradient(135deg,rgba(13,148,136,.40),rgba(94,234,212,.25)),url('article-bg/suctioning.jpg');border-color:#0d9488;box-shadow:0 4px 14px rgba(13,148,136,.35)}
+@media(min-width:640px){.articles-grid{grid-template-columns:1fr 1fr}}
+
+.pdf-folder{display:flex;align-items:center;gap:16px;background:linear-gradient(135deg,#0c4a6e,#0369a1 55%,#0e7490);color:#fff;border-radius:var(--radius);padding:24px 20px;box-shadow:0 6px 20px rgba(15,23,42,.18)}
+.pdf-folder-emoji{font-size:3.4rem;line-height:1}
+.pdf-folder-text{display:flex;flex-direction:column;gap:3px;flex:1}
+.pdf-folder-text h2{font-size:1.55rem;line-height:1.35}
+.pdf-folder-sub{opacity:.95}
+.pdf-folder-cta{font-weight:800;color:#fde68a}
+.pdf-folder-count{background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);padding:3px 13px;border-radius:999px;font-weight:800;white-space:nowrap}
+@media(max-width:480px){.pdf-folder{padding:20px 16px;gap:12px}.pdf-folder-emoji{font-size:2.7rem}.pdf-folder-count{display:none}}
+
+/* ICU-BG: blurred ICU photo background with light medical overlay */
+:root{--card:rgba(255,255,255,.94)}
+body{background:#dbeafe}
+body::before{content:"";position:fixed;inset:-24px;z-index:-2;background:url("icu-bg.jpg") center/cover no-repeat;filter:blur(3px) saturate(1.06);transform:scale(1.04)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(240,249,255,.76),rgba(224,242,254,.85) 55%,rgba(204,251,241,.88));pointer-events:none}
+.social,.pdf-card,.episode,.about,.article-card,article,.related,.ad-slot{backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.ad-slot{background:rgba(248,250,252,.88);color:#64748b;border-color:rgba(100,116,139,.45)}
+section>h2{text-shadow:0 1px 0 rgba(255,255,255,.75)}
+section>.sub{color:#334155;text-shadow:0 1px 0 rgba(255,255,255,.75)}
+.top,footer{background:linear-gradient(135deg,rgba(12,74,110,.95),rgba(3,105,161,.93) 55%,rgba(14,116,144,.93))}
+
+/* SOCIAL-COLORS: ICU header background + official social button colors */
+.top{background:linear-gradient(135deg,rgba(8,47,73,.74),rgba(3,105,161,.64) 55%,rgba(14,116,144,.70)),url("icu-bg.jpg") center/cover no-repeat;text-shadow:0 1px 6px rgba(8,47,73,.55)}
+a.soc-pill{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;color:#fff!important;font-weight:800;text-decoration:none;margin:4px 2px;box-shadow:0 4px 14px rgba(15,23,42,.22);min-height:48px}
+footer nav a.footer-box{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:14px;color:#fff!important;font-weight:900;font-size:1.05rem;text-decoration:none;border:2px solid rgba(255,255,255,.75);margin:5px 3px;text-shadow:0 1px 3px rgba(0,0,0,.35)}
+footer nav a.footer-box.footer-privacy{background:linear-gradient(135deg,#8b5cf6,#6d28d9 55%,#4c1d95)!important;background-color:#6d28d9!important;box-shadow:0 6px 18px rgba(109,40,217,.55)}
+footer nav a.footer-box.footer-contact{background:linear-gradient(135deg,#f97316,#ea580c 55%,#9a3412)!important;background-color:#ea580c!important;box-shadow:0 6px 18px rgba(234,88,12,.55)}
+footer nav a.footer-box.footer-about{background:linear-gradient(135deg,#06b6d4,#0284c7 55%,#075985)!important;background-color:#0284c7!important;box-shadow:0 6px 18px rgba(2,132,199,.55)}
+a.soc-fb{background:#1877F2}
+a.soc-tt{background:linear-gradient(120deg,#25F4EE 0,#000 22%,#000 78%,#FE2C55 100%)}
+a.soc-yt{background:#FF0000}
+
+/* FOLLOW-BAR: clear ICU hero background, big Facebook follow bar, colored socials */
+body::after{background:linear-gradient(180deg,rgba(240,249,255,.70),rgba(224,242,254,.84) 55%,rgba(204,251,241,.88))}
+.hero{background:linear-gradient(180deg,rgba(8,47,73,.42),rgba(12,74,110,.66) 70%,rgba(12,74,110,.78)),url("icu-bg.jpg") center/cover no-repeat;padding-top:16px;text-shadow:0 1px 8px rgba(8,47,73,.6)}
+.hero img{width:min(94%,780px);margin:0 auto;border-radius:22px;max-height:360px;box-shadow:0 14px 36px rgba(8,47,73,.45);border:3px solid rgba(255,255,255,.65)}
+.hero-text{background:transparent;padding:20px 16px 28px}
+.chips span{background:rgba(8,47,73,.45);border:1px solid rgba(255,255,255,.65)}
+.follow-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;margin:18px 0 6px;background:linear-gradient(135deg,#1877F2,#0d5fd6 60%,#0a4fb8);color:#fff;font-weight:900;font-size:1.22rem;line-height:1.45;text-align:center;padding:17px 18px;border-radius:20px;box-shadow:0 10px 26px rgba(24,119,242,.42);border:2px solid rgba(255,255,255,.75);min-height:64px}
+.follow-bar .fb-icon{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;flex-shrink:0;background:#fff;color:#1877F2;border-radius:50%;font-family:Arial,sans-serif;font-size:1.55rem;font-weight:900;line-height:1;padding-top:7px}
+.follow-note2{text-align:center;color:#0c4a6e;font-weight:700;margin:2px 0 4px;text-shadow:0 1px 0 rgba(255,255,255,.8)}
+.socials{gap:10px;margin:14px 0 4px}
+.social{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#fff;min-height:84px;padding:14px 6px;border-radius:18px;font-size:1.06rem;font-weight:900;box-shadow:0 8px 20px rgba(15,23,42,.25)}
+.social small{color:rgba(255,255,255,.92);font-size:.78rem;overflow-wrap:anywhere;line-height:1.35;max-width:100%}
+.social .soc-icon{font-size:1.5rem;line-height:1.1;font-weight:900}
+.social.fb{background:#1877F2}
+.social.fb .soc-icon{font-family:Arial,sans-serif;background:#fff;color:#1877F2;width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;padding-top:6px}
+.social.tt{background:linear-gradient(120deg,#25F4EE 0,#000 24%,#000 76%,#FE2C55 100%)}
+.social.tt .soc-icon{text-shadow:2px 0 #FE2C55,-2px 0 #25F4EE}
+.social.yt{background:#FF0000}
+footer nav a.soc-pill{color:#fff}
+@media(max-width:480px){.follow-bar{font-size:1.12rem;padding:15px 12px}.social{min-height:80px;font-size:1rem}.social small{font-size:.7rem}}
+</style>
+<meta name="google-adsense-account" content="ca-pub-4157593172526991">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4157593172526991" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="hero">
+  <img src="hero.jpg" alt="فريق NursingBob">
+  <div class="hero-text">
+    <h1>نيرسنج بوب / NursingBob</h1>
+    <p class="tagline">شرح تمريضي بالعربي والإنجليزي، ببساطة ومن غير تعقيد</p>
+    <p class="rn">RN. Mohamed Abdeldayem — أخصائي تمريض</p>
+    <div class="chips"><span>عناية مركزة ICU</span><span>طوارئ</span><span>مكافحة عدوى</span><span>تمريض عملي</span></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <a class="follow-bar" href="https://www.facebook.com/NursingBob.Abdeldayem" target="_blank" rel="noopener"><span class="fb-icon" aria-hidden="true">f</span><span>تابع NursingBob على Facebook</span></a>
+  <p class="follow-note2">كل جديد بينزل على الصفحة أول بأول</p>
+  <nav class="socials" aria-label="روابط السوشيال">
+    <a class="social fb" href="https://www.facebook.com/NursingBob.Abdeldayem" target="_blank" rel="noopener"><span class="soc-icon" aria-hidden="true">f</span>فيسبوك<small>NursingBob</small></a>
+    <a class="social tt" href="https://www.tiktok.com/@rn.mohamedabdeldayem" target="_blank" rel="noopener"><span class="soc-icon" aria-hidden="true">♪</span>تيك توك<small>@rn.mohamedabdeldayem</small></a>
+    <a class="social yt" href="https://www.youtube.com/@NursingBob" target="_blank" rel="noopener"><span class="soc-icon" aria-hidden="true">▶</span>يوتيوب<small>@NursingBob</small></a>
+  </nav>
+
+  <!-- AD SLOT: مكان إعلان أعلى الصفحة — حط كود الإعلان هنا بعد تفعيل حساب الإعلانات -->
+  <div class="ad-slot" aria-hidden="true">مساحة إعلانية</div>
+
+  <section id="pdf">
+    <a class="pdf-folder" href="pdf.html" aria-label="افتح فولدر ملفات PDF">
+      <span class="pdf-folder-emoji">📁</span>
+      <div class="pdf-folder-text">
+        <h2>📁 ملفات PDF</h2>
+        <div class="pdf-folder-sub">5 ملفات جوه: 4 تجميعة صور + ملف Interview</div>
+        <div class="pdf-folder-cta">دوس وخش حمّل اللي محتاجه ⬅️</div>
+      </div>
+      <span class="pdf-folder-count">5 ملفات</span>
+    </a>
+  </section>
+
+  <!-- AD SLOT: مكان إعلان بين الملفات والسلاسل — حط كود الإعلان هنا بعد تفعيل حساب الإعلانات -->
+  <div class="ad-slot" aria-hidden="true">مساحة إعلانية</div>
+
+  <section id="series">
+    <h2>🎬 السلاسل والحلقات</h2>
+    <p class="sub">11 سلسلة · 43 حلقة وقائمة تشغيل — دوس على السلسلة وخش على حلقاتها.</p>
+    <div id="series-grid" class="series-grid">
+<button type="button" class="series-card" data-series="0" style="background:linear-gradient(135deg,#0369a1,#0c4a6e)" aria-label="جهاز التنفس الصناعي">
+      <span class="s-emoji">🫁</span><span class="s-en" dir="ltr">MECHANICAL VENTILATOR</span>
+      <span class="s-title">🫁 جهاز التنفس الصناعي</span>
+      <span class="s-tag">من الـ Indications لحد الـ Weaning</span>
+      <span class="s-count">▶️ 8 حلقات</span>
+    </button>
+<button type="button" class="series-card" data-series="1" style="background:linear-gradient(135deg,#be123c,#881337)" aria-label="رسم القلب">
+      <span class="s-emoji">🫀</span><span class="s-en" dir="ltr">ECG</span>
+      <span class="s-title">🫀 رسم القلب</span>
+      <span class="s-tag">من كهربية القلب لحد الإيقاعات</span>
+      <span class="s-count">▶️ 7 حلقات</span>
+    </button>
+<button type="button" class="series-card" data-series="2" style="background:linear-gradient(135deg,#d97706,#92400e)" aria-label="الصدمة الكهربائية">
+      <span class="s-emoji">⚡</span><span class="s-en" dir="ltr">DC SHOCK</span>
+      <span class="s-title">⚡ الصدمة الكهربائية</span>
+      <span class="s-tag">Cardioversion وDefibrillation وإمتى تستخدم كل واحدة</span>
+      <span class="s-count">▶️ 4 حلقات</span>
+    </button>
+<button type="button" class="series-card" data-series="3" style="background:linear-gradient(135deg,#991b1b,#7f1d1d)" aria-label="غازات الدم">
+      <span class="s-emoji">🩸</span><span class="s-en" dir="ltr">ABG</span>
+      <span class="s-title">🩸 غازات الدم</span>
+      <span class="s-tag">تقرأ غازات الدم وتفهمها خطوة بخطوة</span>
+      <span class="s-count">▶️ حلقتين</span>
+    </button>
+<button type="button" class="series-card" data-series="4" style="background:linear-gradient(135deg,#c2410c,#7c2d12)" aria-label="الإصابات والحوادث">
+      <span class="s-emoji">🚑</span><span class="s-en" dir="ltr">TRAUMA</span>
+      <span class="s-title">🚑 الإصابات والحوادث</span>
+      <span class="s-tag">استلام حالة التروما وتقييمها صح</span>
+      <span class="s-count">▶️ 3 حلقات</span>
+    </button>
+<button type="button" class="series-card" data-series="5" style="background:linear-gradient(135deg,#6d28d9,#4c1d95)" aria-label="الأدوية">
+      <span class="s-emoji">💊</span><span class="s-en" dir="ltr">ICU DRUGS</span>
+      <span class="s-title">💊 الأدوية</span>
+      <span class="s-tag">أدوية العناية المركزة وحساب جرعاتها</span>
+      <span class="s-count">▶️ 3 حلقات</span>
+    </button>
+<button type="button" class="series-card" data-series="6" style="background:linear-gradient(135deg,#dc2626,#991b1b)" aria-label="مهارات الطوارئ">
+      <span class="s-emoji">🚨</span><span class="s-en" dir="ltr">EMERGENCY SKILLS</span>
+      <span class="s-title">🚨 مهارات الطوارئ</span>
+      <span class="s-tag">BLS وACLS ومهارات تنقذ حياة</span>
+      <span class="s-count">▶️ 6 حلقات</span>
+    </button>
+<button type="button" class="series-card" data-series="7" style="background:linear-gradient(135deg,#0f766e,#134e4a)" aria-label="مهارات العناية المركزة">
+      <span class="s-emoji">🩺</span><span class="s-en" dir="ltr">ICU SKILLS</span>
+      <span class="s-title">🩺 مهارات العناية المركزة</span>
+      <span class="s-tag">تقييم الوعي والشفط الصح لمريض التنفس</span>
+      <span class="s-count">▶️ حلقتين</span>
+    </button>
+<button type="button" class="series-card" data-series="8" style="background:linear-gradient(135deg,#a21caf,#701a75)" aria-label="الأمراض">
+      <span class="s-emoji">🤒</span><span class="s-en" dir="ltr">DISEASES</span>
+      <span class="s-title">🤒 الأمراض</span>
+      <span class="s-tag">حالات مهمة هتقابلك في العناية والطوارئ</span>
+      <span class="s-count">▶️ 4 حلقات</span>
+    </button>
+<button type="button" class="series-card" data-series="9" style="background:linear-gradient(135deg,#16a34a,#14532d)" aria-label="جودة">
+      <span class="s-emoji">✅</span><span class="s-en" dir="ltr">QUALITY</span>
+      <span class="s-title">✅ جودة</span>
+      <span class="s-tag">الجودة في الشغل اليومي ببساطة</span>
+      <span class="s-count">▶️ حلقة واحدة</span>
+    </button>
+<button type="button" class="series-card wide" data-series="10" style="background:linear-gradient(135deg,#1d4ed8,#1e3a8a)" aria-label="قوائم تشغيل">
+      <span class="s-emoji">🎬</span>
+      <span class="s-title">🎬 قوائم تشغيل</span>
+      <span class="s-tag">خرافات ومعلومات ع الماشي</span>
+      <span class="s-count">▶️ 3 قوائم</span>
+    </button>
+    </div>
+    <div id="series-detail">
+      <button type="button" class="back-btn" onclick="showGrid()">⬅️ رجوع للسلاسل</button>
+      <div class="detail-banner" id="detail-banner"></div>
+      <div class="episodes" id="episodes" style="margin-top:14px"></div>
+      <button type="button" class="back-btn" onclick="showGrid()">⬅️ رجوع للسلاسل</button>
+    </div>
+  </section>
+
+  <!-- AD SLOT: مكان إعلان بعد السلاسل — حط كود الإعلان هنا بعد تفعيل حساب الإعلانات -->
+  <div class="ad-slot" aria-hidden="true">مساحة إعلانية</div>
+
+
+  <section id="articles">
+    <h2>📝 مقالات شرح</h2>
+    <p class="sub">مقالات تعليمية مكتوبة ببساطة في العناية المركزة والطوارئ ومكافحة العدوى، بقلم RN. Mohamed Abdeldayem.</p>
+    <div class="articles-grid">
+<a class="article-card bg-ventilator" href="articles/mechanical-ventilator-basics.html"><h3>🫁 أساسيات جهاز التنفس الصناعي Mechanical Ventilator</h3><p>شرح عملي بسيط لأساسيات جهاز التنفس الصناعي: ليه بنستخدمه، أهم الإعدادات، الإنذارات، ودور التمريض اليومي مع المريض.</p></a>
+<a class="article-card bg-abg" href="articles/abg-interpretation.html"><h3>🩸 قراءة غازات الدم ABG خطوة بخطوة</h3><p>طريقة مرتبة وبسيطة لقراءة تحليل غازات الدم الشرياني ABG: الأكسجين، الحموضة، السبب تنفسي ولا أيضي، والتعويض.</p></a>
+<a class="article-card bg-ecg" href="articles/ecg-basics.html"><h3>🫀 أساسيات رسم القلب ECG للمبتدئين</h3><p>مدخل عملي لرسم القلب: تركيب الأقطاب، ورقة الرسم، حساب النبض، والقراءة المنظمة خطوة بخطوة من غير لخبطة.</p></a>
+<a class="article-card bg-defibrillation" href="articles/cardioversion-vs-defibrillation.html"><h3>⚡ الفرق بين Cardioversion وDefibrillation</h3><p>إمتى بنستخدم الصدمة المتزامنة وإمتى غير المتزامنة، ودور التمريض في تجهيز المريض وجهاز الصدمات بأمان.</p></a>
+<a class="article-card bg-gcs" href="articles/gcs-assessment.html"><h3>🩺 تقييم الوعي بمقياس GCS</h3><p>شرح مقياس جلاسجو للوعي بمكوناته الثلاثة، وطريقة التسجيل الصح، وأهمية متابعة التغير مع الوقت.</p></a>
+<a class="article-card bg-pressure-ulcer" href="articles/pressure-ulcer-prevention.html"><h3>🛏️ الوقاية من قرح الفراش Pressure Ulcer</h3><p>إزاي تمنع قرح الفراش قبل ما تحصل: عوامل الخطر، تقييم الجلد، التقليب، والتغذية، ودور التمريض اليومي.</p></a>
+<a class="article-card bg-hyperkalemia" href="articles/hyperkalemia-nursing.html"><h3>🍌 ارتفاع البوتاسيوم Hyperkalemia: العلامات ودور التمريض</h3><p>ليه ارتفاع البوتاسيوم خطير على القلب، أهم أسبابه وعلاماته وتغيرات رسم القلب، ودور التمريض في الاكتشاف والمتابعة.</p></a>
+<a class="article-card bg-hand-hygiene" href="articles/infection-control-hand-hygiene.html"><h3>🧼 مكافحة العدوى وغسل الإيدين في المستشفى</h3><p>اللحظات الخمس لغسل الإيدين، الفرق بين المية والصابون والكحول، والاحتياطات القياسية اللي تحمي المريض والفريق.</p></a>
+<a class="article-card bg-bls" href="articles/bls-basics.html"><h3>🚨 خطوات الإنعاش القلبي الأساسي BLS</h3><p>خطوات الإنعاش القلبي الرئوي للبالغين بترتيب واضح: التأكد من الاستجابة، طلب المساعدة، الضغطات، وجهاز AED.</p></a>
+<a class="article-card bg-suctioning" href="articles/suctioning-ventilator-patient.html"><h3>🫁 الشفط الصح لمريض جهاز التنفس الصناعي Suctioning</h3><p>إمتى نشفط وإزاي بأمان: التجهيز، التعقيم، مدة الشفط، ومراقبة المريض قبل وأثناء وبعد الإجراء.</p></a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>عن NursingBob</h2>
+    <div class="about">
+      <p>NursingBob منصة شرح تمريضي بالعربي والإنجليزي، ببساطة ومن غير تعقيد، بيقدمها RN. Mohamed Abdeldayem — أخصائي تمريض. الفكرة إن المعلومة اللي بتقابلك على سرير المريض وفي الشيفت توصلك بشكل عملي ومباشر: إيه اللي هتشوفه، وإيه اللي هتعمله، وإيه الغلطة اللي تتجنبها، من غير حشو كتب ولا مصطلحات معقدة من غير شرح.</p>
+      <h3>🩺 العناية المركزة ICU</h3>
+      <p>في العناية المركزة المريض حالته بتتغير بسرعة، والتمريض هو أول عين بتلقط التغيير. عشان كده بنشرح جهاز التنفس الصناعي من دواعي الاستخدام لحد الفطام، وقراءة غازات الدم ABG خطوة بخطوة، وأدوية العناية وحساب جرعاتها زي Noradrenaline وAdenosine، ومهارات التقييم والشفط الصح لمريض على جهاز تنفس. الهدف إنك تبقى فاهم الجهاز والأرقام اللي قدامك، مش حافظ خطوات وخلاص.</p>
+      <h3>🚨 الطوارئ</h3>
+      <p>في الطوارئ الثواني بتفرق. بنغطي الإنعاش القلبي الأساسي والمتقدم BLS وACLS، والصدمة الكهربائية وإمتى تختار Cardioversion وإمتى Defibrillation، واستلام حالة الإصابات وتقييمها بطريقة منظمة، ومهارات سريعة زي التعامل مع الاختناق وفهم علامات الخطر. شرح عملي يخليك جاهز تتصرف صح تحت ضغط.</p>
+      <h3>🧼 مكافحة العدوى</h3>
+      <p>مكافحة العدوى مش إجراء شكلي، دي حماية للمريض وليك وللفريق كله. بنبسط قواعد النظافة والتعقيم والاحتياطات القياسية وإزاي تطبقها في الشغل اليومي من غير ما تعطل سير العمل، لأن أغلب العدوى المكتسبة في المستشفى ممكن تتفادى بخطوات بسيطة ثابتة لو اتعملت صح كل مرة.</p>
+      <p style="margin-top:12px">تابع السلاسل بالفيديو، وحمّل ملفات PDF، ولو بتجهز لإنترفيو ICU أو طوارئ هتلاقي أسئلة بالإجابات تساعدك تراجع أهم النقط قبل المقابلة.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="f-name">NursingBob — نيرسنج بوب</div>
+    <p>RN. Mohamed Abdeldayem — أخصائي تمريض</p>
+    <nav>
+      <a class="soc-pill soc-fb" href="https://www.facebook.com/NursingBob.Abdeldayem" target="_blank" rel="noopener">f فيسبوك</a>
+      <a class="soc-pill soc-tt" href="https://www.tiktok.com/@rn.mohamedabdeldayem" target="_blank" rel="noopener">♪ تيك توك</a>
+      <a class="soc-pill soc-yt" href="https://www.youtube.com/@NursingBob" target="_blank" rel="noopener">▶ يوتيوب</a>
+      <a class="footer-box footer-about" style="background:linear-gradient(135deg,#06b6d4,#0284c7 55%,#075985)!important;background-color:#0284c7!important;color:#fff!important;box-shadow:0 6px 18px rgba(2,132,199,.55)" href="about.html">عن NursingBob</a>
+      <a class="footer-box footer-privacy" style="background:linear-gradient(135deg,#8b5cf6,#6d28d9 55%,#4c1d95)!important;background-color:#6d28d9!important;color:#fff!important;box-shadow:0 6px 18px rgba(109,40,217,.55)" href="privacy.html">سياسة الخصوصية</a>
+      <a class="footer-box footer-contact" style="background:linear-gradient(135deg,#f97316,#ea580c 55%,#9a3412)!important;background-color:#ea580c!important;color:#fff!important;box-shadow:0 6px 18px rgba(234,88,12,.55)" href="contact.html">تواصل معانا</a>
+    </nav>
+    <p>© 2026 NursingBob — كل الحقوق محفوظة</p>
+  </footer>
+</div>
+
+<script>
+const SERIES=[{"emoji": "🫁", "title": "جهاز التنفس الصناعي", "en": "MECHANICAL VENTILATOR", "tag": "من الـ Indications لحد الـ Weaning", "count": "8 حلقات", "grad": "linear-gradient(135deg,#0369a1,#0c4a6e)", "episodes": [{"title": "الحلقة الأولى: الـ Indications", "url": "https://www.facebook.com/reel/1788667302399944"}, {"title": "الحلقة التانية: Parts & ETT", "url": "https://www.facebook.com/reel/29751377801142126"}, {"title": "الحلقة التالتة: الـ Parameters", "url": "https://www.facebook.com/reel/1147733967938322"}, {"title": "الحلقة الرابعة: المودات", "url": "https://www.facebook.com/reel/963541913081250"}, {"title": "الحلقة الخامسة: Alarms and Complications", "url": "https://www.facebook.com/reel/1819756576015099"}, {"title": "الحلقة السادسة: PT Care وWeaning", "url": "https://www.facebook.com/reel/983583368143167"}, {"title": "الفلتر البكتيري ولا المرطب؟", "url": "https://www.facebook.com/reel/954432827318168"}, {"title": "يعني إيه PEEP؟", "url": "https://www.facebook.com/reel/1801442721069992"}]}, {"emoji": "🫀", "title": "رسم القلب", "en": "ECG", "tag": "من كهربية القلب لحد الإيقاعات", "count": "7 حلقات", "grad": "linear-gradient(135deg,#be123c,#881337)", "episodes": [{"title": "الحلقة الأولى: مقدمة + كهربية القلب", "url": "https://www.facebook.com/reel/906892919100615"}, {"title": "الحلقة التانية: إزاي نعمل رسم القلب؟", "url": "https://www.facebook.com/reel/1635650484283276"}, {"title": "الحلقة التالتة: ورقة رسم القلب", "url": "https://www.facebook.com/reel/1873284287453759"}, {"title": "الحلقة الرابعة: إزاي تحسب الـ Heart Rate", "url": "https://www.facebook.com/reel/1882582002738065"}, {"title": "الحلقة الخامسة: الإيقاعات الأذينية AF وFlutter وSVT وPAC", "url": "https://www.facebook.com/reel/1191342720082714"}, {"title": "الحلقة السادسة: Heart Block وRBBB وLBBB", "url": "https://www.facebook.com/reel/1172241892081030"}, {"title": "الدورة الدموية في القلب Coronary Circulation", "url": "https://www.facebook.com/reel/2405191686677085"}]}, {"emoji": "⚡", "title": "الصدمة الكهربائية", "en": "DC SHOCK", "tag": "Cardioversion وDefibrillation وإمتى تستخدم كل واحدة", "count": "4 حلقات", "grad": "linear-gradient(135deg,#d97706,#92400e)", "episodes": [{"title": "الحلقة الأولى: Cardioversion vs Defibrillation", "url": "https://www.facebook.com/reel/1102558522384487"}, {"title": "الحلقة التانية: استخدامات جهاز الصدمات", "url": "https://www.facebook.com/reel/1837221087712257"}, {"title": "الحلقة التالتة: TCP منظم ضربات القلب الخارجي", "url": "https://www.facebook.com/reel/1109485478290808"}, {"title": "الحلقة الرابعة: Shockable vs Non-shockable Rhythms", "url": "https://www.facebook.com/reel/2113331646240893"}]}, {"emoji": "🩸", "title": "غازات الدم", "en": "ABG", "tag": "تقرأ غازات الدم وتفهمها خطوة بخطوة", "count": "حلقتين", "grad": "linear-gradient(135deg,#991b1b,#7f1d1d)", "episodes": [{"title": "الحلقة الأولى", "url": "https://www.facebook.com/reel/2164339750849173"}, {"title": "الحلقة التانية", "url": "https://www.facebook.com/reel/1124519617107263"}]}, {"emoji": "🚑", "title": "الإصابات والحوادث", "en": "TRAUMA", "tag": "استلام حالة التروما وتقييمها صح", "count": "3 حلقات", "grad": "linear-gradient(135deg,#c2410c,#7c2d12)", "episodes": [{"title": "الحلقة الأولى: يعني إيه تروما؟", "url": "https://www.facebook.com/reel/1408356337947356"}, {"title": "الحلقة التانية: إزاي تعمل Assessment؟", "url": "https://www.facebook.com/reel/1483010953957482"}, {"title": "طريقة MIST لاستلام الحالة", "url": "https://www.facebook.com/reel/1661911868869655"}]}, {"emoji": "💊", "title": "الأدوية", "en": "ICU DRUGS", "tag": "أدوية العناية المركزة وحساب جرعاتها", "count": "3 حلقات", "grad": "linear-gradient(135deg,#6d28d9,#4c1d95)", "episodes": [{"title": "Noradrenaline بيستخدم لإيه؟", "url": "https://www.facebook.com/reel/1534033492110431"}, {"title": "Noradrenaline إزاي تحسب جرعته؟", "url": "https://www.facebook.com/reel/39798167346494650"}, {"title": "Adenosine في دقايق", "url": "https://www.facebook.com/reel/2426300638142501"}]}, {"emoji": "🚨", "title": "مهارات الطوارئ", "en": "EMERGENCY SKILLS", "tag": "BLS وACLS ومهارات تنقذ حياة", "count": "6 حلقات", "grad": "linear-gradient(135deg,#dc2626,#991b1b)", "episodes": [{"title": "BLS", "url": "https://www.facebook.com/reel/2151844638811950"}, {"title": "ACLS", "url": "https://www.facebook.com/reel/1112826031787344"}, {"title": "Tension Pneumothorax", "url": "https://www.facebook.com/reel/1867019947959341"}, {"title": "Heimlich Maneuver", "url": "https://www.facebook.com/reel/2198614940749271"}, {"title": "يعني إيه Gasping", "url": "https://www.facebook.com/reel/4496017697317589"}, {"title": "5H & 5T", "url": "https://www.facebook.com/reel/1602571754503396"}]}, {"emoji": "🩺", "title": "مهارات العناية المركزة", "en": "ICU SKILLS", "tag": "تقييم الوعي والشفط الصح لمريض التنفس", "count": "حلقتين", "grad": "linear-gradient(135deg,#0f766e,#134e4a)", "episodes": [{"title": "GCS تقييم درجة الوعي", "url": "https://www.facebook.com/reel/1453021993684845"}, {"title": "إزاي تشفط صح لمريض على جهاز تنفس؟", "url": "https://www.facebook.com/reel/2844681732593579"}]}, {"emoji": "🤒", "title": "الأمراض", "en": "DISEASES", "tag": "حالات مهمة هتقابلك في العناية والطوارئ", "count": "4 حلقات", "grad": "linear-gradient(135deg,#a21caf,#701a75)", "episodes": [{"title": "Hyperkalemia", "url": "https://www.facebook.com/reel/1462303412514444"}, {"title": "Cardiac Tamponade", "url": "https://www.facebook.com/reel/3062702213933523"}, {"title": "AF Management", "url": "https://www.facebook.com/reel/2630149054114097"}, {"title": "Pressure Ulcer قرح الفراش", "url": "https://www.facebook.com/reel/1536372011885617"}]}, {"emoji": "✅", "title": "جودة", "en": "QUALITY", "tag": "الجودة في الشغل اليومي ببساطة", "count": "حلقة واحدة", "grad": "linear-gradient(135deg,#16a34a,#14532d)", "episodes": [{"title": "الـ OVR في 3 دقايق", "url": "https://www.facebook.com/reel/29818956577699427"}]}, {"emoji": "🎬", "title": "قوائم تشغيل", "en": "", "tag": "خرافات ومعلومات ع الماشي", "count": "3 قوائم", "grad": "linear-gradient(135deg,#1d4ed8,#1e3a8a)", "episodes": [{"title": "خرافات ع الماشي", "url": "https://www.facebook.com/watch/61595642244201/1625862159300940"}, {"title": "معلومات تمريضية ع الماشي", "url": "https://www.facebook.com/watch/61595642244201/2393271171457631"}, {"title": "معلومات عامة ع الماشي", "url": "https://www.facebook.com/watch/61595642244201/1992481518825637"}]}];
+const grid=document.getElementById('series-grid');
+const detail=document.getElementById('series-detail');
+const banner=document.getElementById('detail-banner');
+const epsBox=document.getElementById('episodes');
+function openSeries(i){
+  const s=SERIES[i];
+  banner.style.background=s.grad;
+  banner.innerHTML='<div class="s-emoji">'+s.emoji+'</div>'
+    +(s.en?'<div class="s-en" dir="ltr">'+s.en+'</div>':'')
+    +'<h3>'+s.emoji+' '+s.title+'</h3><p>'+s.tag+'</p><p><strong>'+s.count+'</strong></p>';
+  epsBox.innerHTML=s.episodes.map(function(ep,idx){
+    return '<a class="episode" href="'+ep.url+'" target="_blank" rel="noopener">'
+      +'<span class="ep-num">'+(idx+1)+'</span><span>'+ep.title+'</span>'
+      +'<span class="ep-play">▶️</span></a>';
+  }).join('');
+  grid.style.display='none';
+  detail.style.display='block';
+  document.getElementById('series').scrollIntoView({behavior:'smooth'});
+}
+function showGrid(){
+  detail.style.display='none';
+  grid.style.display='grid';
+  document.getElementById('series').scrollIntoView({behavior:'smooth'});
+}
+document.querySelectorAll('.series-card').forEach(function(card){
+  card.addEventListener('click',function(){openSeries(Number(card.dataset.series));});
+});
+</script>
+<script data-goatcounter="https://nursingbob.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
