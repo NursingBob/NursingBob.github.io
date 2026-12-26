@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أساسيات جهاز التنفس الصناعي Mechanical Ventilator | NursingBob</title>
+<meta name="description" content="شرح عملي بسيط لأساسيات جهاز التنفس الصناعي: ليه بنستخدمه، أهم الإعدادات، الإنذارات، ودور التمريض اليومي مع المريض.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0f172a;--muted:#475569;--bg:#f1f5f9;--card:#fff;--brand:#0369a1;--radius:18px}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.85}
+a{color:var(--brand)}
+.wrap{max-width:820px;margin:0 auto;padding:18px 14px 40px}
+.top{background:linear-gradient(135deg,#0c4a6e,#0369a1 55%,#0e7490);color:#fff;border-radius:22px;padding:26px 20px;text-align:center}
+.top .brand{font-weight:800;font-size:1.15rem}
+.top h1{font-size:1.7rem;line-height:1.45;margin-top:8px}
+.top .meta{opacity:.93;margin-top:10px;font-size:.95rem}
+.back-btn{display:inline-block;margin:16px 0;background:var(--card);color:var(--brand);border:2px solid var(--brand);font-weight:800;padding:8px 18px;border-radius:999px;text-decoration:none}
+article{background:var(--card);border-radius:var(--radius);padding:24px 20px;box-shadow:0 3px 12px rgba(15,23,42,.08)}
+article h2{color:var(--brand);font-size:1.28rem;margin:22px 0 6px;line-height:1.5}
+article h2:first-child{margin-top:0}
+article p{margin:8px 0;color:#1e293b}
+article ul{margin:8px 22px 8px 0}
+article li{margin:4px 0}
+.note{background:#fef9c3;border:1px solid #fde68a;border-radius:14px;padding:14px 16px;margin-top:24px;font-size:.95rem}
+.ad-slot{margin:22px 0;border:2px dashed #cbd5e1;border-radius:14px;padding:22px 12px;text-align:center;color:#94a3b8;background:#f8fafc;font-size:.9rem}
+.related{background:var(--card);border-radius:var(--radius);padding:18px 20px;margin-top:18px;box-shadow:0 3px 12px rgba(15,23,42,.08)}
+.related h2{font-size:1.15rem;margin-bottom:8px}
+.related a{display:block;padding:7px 0;font-weight:700;text-decoration:none}
+footer{margin-top:28px;background:#0c4a6e;color:#e0f2fe;text-align:center;padding:24px 16px;border-radius:22px}
+footer .f-name{font-size:1.25rem;font-weight:800;color:#fff}
+footer nav{display:flex;gap:16px;justify-content:center;margin:12px 0;flex-wrap:wrap}
+footer nav a{color:#bae6fd;font-weight:700;text-decoration:none}
+@media(min-width:640px){.top h1{font-size:2.1rem}article{padding:30px 34px}}
+
+/* ICU-BG: blurred ICU photo background with light medical overlay */
+:root{--card:rgba(255,255,255,.94)}
+body{background:#dbeafe}
+body::before{content:"";position:fixed;inset:-24px;z-index:-2;background:url("../icu-bg.jpg") center/cover no-repeat;filter:blur(3px) saturate(1.06);transform:scale(1.04)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(240,249,255,.76),rgba(224,242,254,.85) 55%,rgba(204,251,241,.88));pointer-events:none}
+.social,.pdf-card,.episode,.about,.article-card,article,.related,.ad-slot{backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.ad-slot{background:rgba(248,250,252,.88);color:#64748b;border-color:rgba(100,116,139,.45)}
+section>h2{text-shadow:0 1px 0 rgba(255,255,255,.75)}
+section>.sub{color:#334155;text-shadow:0 1px 0 rgba(255,255,255,.75)}
+.top,footer{background:linear-gradient(135deg,rgba(12,74,110,.95),rgba(3,105,161,.93) 55%,rgba(14,116,144,.93))}
+
+/* SOCIAL-COLORS: ICU header background + official social button colors */
+.top{background:linear-gradient(135deg,rgba(8,47,73,.74),rgba(3,105,161,.64) 55%,rgba(14,116,144,.70)),url("../icu-bg.jpg") center/cover no-repeat;text-shadow:0 1px 6px rgba(8,47,73,.55)}
+a.soc-pill{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;color:#fff!important;font-weight:800;text-decoration:none;margin:4px 2px;box-shadow:0 4px 14px rgba(15,23,42,.22);min-height:48px}
+footer nav a.footer-box{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:14px;color:#fff!important;font-weight:900;font-size:1.05rem;text-decoration:none;border:2px solid rgba(255,255,255,.75);margin:5px 3px;text-shadow:0 1px 3px rgba(0,0,0,.35)}
+footer nav a.footer-box.footer-privacy{background:linear-gradient(135deg,#8b5cf6,#6d28d9 55%,#4c1d95)!important;background-color:#6d28d9!important;box-shadow:0 6px 18px rgba(109,40,217,.55)}
+footer nav a.footer-box.footer-contact{background:linear-gradient(135deg,#f97316,#ea580c 55%,#9a3412)!important;background-color:#ea580c!important;box-shadow:0 6px 18px rgba(234,88,12,.55)}
+footer nav a.footer-box.footer-about{background:linear-gradient(135deg,#06b6d4,#0284c7 55%,#075985)!important;background-color:#0284c7!important;box-shadow:0 6px 18px rgba(2,132,199,.55)}
+a.soc-fb{background:#1877F2}
+a.soc-tt{background:linear-gradient(120deg,#25F4EE 0,#000 22%,#000 78%,#FE2C55 100%)}
+a.soc-yt{background:#FF0000}
+</style>
+<meta name="google-adsense-account" content="ca-pub-4157593172526991">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4157593172526991" crossorigin="anonymous"></script>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="brand">NursingBob — نيرسنج بوب</div>
+  <h1>🫁 أساسيات جهاز التنفس الصناعي Mechanical Ventilator</h1>
+  <p class="meta">بقلم RN. Mohamed Abdeldayem — أخصائي تمريض · 26 ديسمبر 2026</p>
+</header>
+<a class="back-btn" href="../index.html">⬅️ رجوع للصفحة الرئيسية</a>
+<article>
+<p>جهاز التنفس الصناعي Mechanical Ventilator مش علاج في حد ذاته، لكنه وسيلة دعم بتساعد المريض يتنفس لحد ما السبب الأساسي يتحسن. الممرض اللي فاهم الجهاز يقدر يلقط التغيير بدري، ويميز بين إنذار بسيط في الدائرة ومشكلة حقيقية في المريض. الهدف من المقال ده إنك تبص للجهاز بثقة: تفهم ليه المريض عليه، والأرقام اللي قدامك معناها إيه، وإيه دورك في كل شيفت.</p>
+<h2>إمتى المريض بيحتاج جهاز تنفس؟</h2>
+<p>أشهر سببين هما فشل التنفس بنقص الأكسجين Hypoxemic Respiratory Failure، لما الأكسجين في الدم يفضل واطي رغم وسائل الأكسجين العادية، وفشل التنفس بزيادة ثاني أكسيد الكربون Hypercapnic Respiratory Failure، لما التهوية تبقى ضعيفة وCO2 يتراكم ويعمل حموضة في الدم. كمان ممكن المريض يتحط على الجهاز لحماية مجرى الهواء لو درجة وعيه واطية ومش قادر يحمي نفسه من الشفط Aspiration، أو بعد عمليات كبيرة، أو في حالات صدمة وإصابات شديدة. القرار دايمًا للفريق المعالج، ودور التمريض هو التقييم المستمر والتبليغ عن أي تدهور.</p>
+<h2>أهم الإعدادات اللي لازم تعرف معناها</h2>
+<ul>
+<li>FiO2: نسبة الأكسجين في الهواء اللي الجهاز بيديه للمريض، وبتتظبط حسب تشبع الأكسجين المستهدف للحالة.</li>
+<li>PEEP: ضغط إيجابي بيفضل موجود في نهاية الزفير، وبيساعد الحويصلات الهوائية تفضل مفتوحة ويحسن الأكسجين.</li>
+<li>Respiratory Rate: عدد مرات التنفس اللي الجهاز بيديها في الدقيقة.</li>
+<li>Tidal Volume: حجم الهواء في كل نفس، وبيتحسب على الوزن المثالي المتوقع للمريض Predicted Body Weight مش وزنه الفعلي، لحماية الرئة من التمدد الزايد.</li>
+<li>Pressure Support: دعم بالضغط بيساعد المريض وهو بيتنفس بنفسه، وبيستخدم غالبًا في مراحل الفطام.</li>
+</ul>
+<p>المودات Modes بتختلف في مين اللي بيبدأ النفس ومين اللي بيتحكم في حجمه أو ضغطه، زي Volume Control وPressure Control وPressure Support وCPAP. مش مطلوب منك تختار المود، لكن مطلوب تعرف المريض على أنهي مود، وهل بيتنفس مع الجهاز ولا بيقاومه.</p>
+<h2>الإنذارات Alarms: بص للمريض الأول</h2>
+<p>أهم قاعدة: لما الإنذار يرن، بص للمريض قبل ما تبص للجهاز. شوف صدره بيتحرك ولا لا، ولونه، وتشبع الأكسجين SpO2، ونبضه وضغطه. إنذار الضغط العالي High Pressure ممكن يكون سببه إفرازات، أو عض المريض على الأنبوبة، أو التواء في الدائرة، أو كحة ومقاومة، أو مشكلة في الرئة زي استرواح الصدر Pneumothorax. إنذار الضغط الواطي أو الحجم الواطي ممكن يعني تسريب أو انفصال في الدائرة أو الأنبوبة اتحركت من مكانها. ما تسكتش الإنذار وتمشي؛ حدد السبب، ولو المريض متدهور اطلب مساعدة فورًا وبلغ الطبيب، وجهز وسيلة تهوية يدوية Bag-Valve عند السرير حسب بروتوكول المكان.</p>
+<h2>دور التمريض اليومي مع مريض على جهاز تنفس</h2>
+<ul>
+<li>تأكد من علامة عمق الأنبوبة الحنجرية ETT عند الأسنان أو الشفة وقارنها بالتوثيق، وثبات الأنبوبة والرباط.</li>
+<li>ارفع رأس السرير من 30 إلى 45 درجة لو مفيش مانع طبي، لأن ده بيقلل خطر الالتهاب الرئوي المرتبط بجهاز التنفس VAP.</li>
+<li>عناية منتظمة بالفم Oral Care حسب البروتوكول، وشفط الإفرازات عند الحاجة بس مش بجدول ثابت.</li>
+<li>راقب حرارة المريض وإفرازاته وتشبع الأكسجين وأصوات الصدر، وبلغ عن أي تغيير.</li>
+<li>قيّم الألم والهياج ومستوى التهدئة، لأن مقاومة المريض للجهاز ممكن تكون علامة ألم أو نقص أكسجين أو امتلاء مثانة أو قلق.</li>
+<li>حرك المريض وقلبه بانتظام، وراقب الجلد حوالين الأنبوبة والرباط عشان ما يحصلش قرح ضغط.</li>
+<li>تأكد إن الدائرة نضيفة ومفيهاش مية متجمعة راجعة ناحية المريض، وإن الفلتر والمرطب شغالين حسب تعليمات المكان.</li>
+</ul>
+<h2>الفطام Weaning باختصار</h2>
+<p>الفطام هو تقليل دعم الجهاز تدريجيًا لما سبب فشل التنفس يتحسن، والمريض يبقى صاحي نسبيًا وقادر يحمي مجرى الهواء ويكح كويس، والأكسجين والضغط مستقرين بدعم قليل. الفريق ممكن يعمل اختبار تنفس تلقائي Spontaneous Breathing Trial ويراقب سرعة التنفس والتشبع والنبض والضغط ودرجة الراحة. دورك أثناء الاختبار هو المراقبة القريبة والتبليغ الفوري عن ضيق نفس أو هبوط تشبع أو عرق وهياج، وتجهيز المريض نفسيًا وشرح اللي بيحصل له لو صاحي.</p>
+<h2>الخلاصة العملية</h2>
+<p>افهم سبب وجود المريض على الجهاز، واعرف معنى FiO2 وPEEP وعدد مرات التنفس وحجم النفس، وبص للمريض قبل الجهاز مع أي إنذار، وحافظ على رأس السرير مرفوع والفم نضيف والأنبوبة ثابتة في مكانها. التمريض اليقظ هو خط الأمان الأول لمريض جهاز التنفس.</p>
+<div class="note">تنبيه: هذا المحتوى تعليمي عام لطلبة وممرضي التمريض، ولا يغني عن بروتوكول مكان العمل ولا عن تقييم الطبيب والفريق المعالج للحالة.</div>
+</article>
+<!-- AD SLOT: مكان إعلان داخل الصفحة — حط كود الإعلان هنا بعد تفعيل حساب الإعلانات -->
+<div class="ad-slot" aria-hidden="true">مساحة إعلانية</div>
+<div class="related"><h2>اقرأ كمان على NursingBob</h2><a href="abg-interpretation.html">🩸 قراءة غازات الدم ABG خطوة بخطوة</a><a href="ecg-basics.html">🫀 أساسيات رسم القلب ECG للمبتدئين</a><a href="../pdf.html">📁 ملفات PDF للتحميل</a><a href="../index.html#series">🎬 السلاسل والحلقات بالفيديو</a></div>
+<footer>
+  <div class="f-name">NursingBob — نيرسنج بوب</div>
+  <p>RN. Mohamed Abdeldayem — أخصائي تمريض</p>
+  <nav>
+    <a href="../index.html">الرئيسية</a>
+    <a href="../pdf.html">ملفات PDF</a>
+    <a href="../index.html#series">السلاسل والحلقات</a>
+    <a class="footer-box footer-about" style="background:linear-gradient(135deg,#06b6d4,#0284c7 55%,#075985)!important;background-color:#0284c7!important;color:#fff!important;box-shadow:0 6px 18px rgba(2,132,199,.55)" href="../about.html">عن NursingBob</a>
+    <a class="footer-box footer-privacy" style="background:linear-gradient(135deg,#8b5cf6,#6d28d9 55%,#4c1d95)!important;background-color:#6d28d9!important;color:#fff!important;box-shadow:0 6px 18px rgba(109,40,217,.55)" href="../privacy.html">سياسة الخصوصية</a>
+    <a class="footer-box footer-contact" style="background:linear-gradient(135deg,#f97316,#ea580c 55%,#9a3412)!important;background-color:#ea580c!important;color:#fff!important;box-shadow:0 6px 18px rgba(234,88,12,.55)" href="../contact.html">تواصل معانا</a>
+  </nav>
+  <p>© 2026 NursingBob — كل الحقوق محفوظة</p>
+</footer>
+</div>
+<script data-goatcounter="https://nursingbob.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
