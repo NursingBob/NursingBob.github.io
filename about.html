@@ -101,5 +101,49 @@ a.soc-yt{background:#FF0000}
 </div>
 <script data-goatcounter="https://nursingbob.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+
+<style id="nb-enhance">
+.pdf-cover{width:100%;height:190px;object-fit:cover;object-position:center top;display:block}
+.nb-anim{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.nb-anim.nb-in{opacity:1;transform:none}
+.series-card,.pdf-card,.article-card,.social{transition:transform .18s ease,box-shadow .18s ease}
+.series-card:active,.pdf-card:active,.article-card:active,.social:active{transform:scale(.98)}
+@media(hover:hover){.series-card:hover,.pdf-card:hover,.article-card:hover{transform:translateY(-3px)}}
+#nb-nav{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-top:1px solid #cbd5e1;box-shadow:0 -4px 16px rgba(15,23,42,.12)}
+#nb-nav a{flex:1;text-align:center;padding:9px 2px 7px;color:#334155;font-weight:800;font-size:.82rem;text-decoration:none}
+#nb-nav a span{display:block;font-size:1.25rem;line-height:1.2}
+body{padding-bottom:74px}
+#nb-dark-btn{position:fixed;top:14px;left:14px;z-index:61;width:48px;height:48px;border-radius:50%;border:2px solid rgba(255,255,255,.8);background:rgba(12,74,110,.92);color:#fff;font-size:1.3rem;cursor:pointer;box-shadow:0 4px 14px rgba(15,23,42,.3)}
+body.nb-dark{--ink:#e2e8f0;--muted:#a8bdd3;--bg:#0b1220;--card:rgba(15,23,42,.94);--brand:#38bdf8;color:#e2e8f0;background:#0b1220}
+body.nb-dark::after{background:linear-gradient(180deg,rgba(2,6,23,.82),rgba(2,6,23,.9))!important}
+body.nb-dark #nb-nav{background:rgba(15,23,42,.96);border-top-color:#1e293b}
+body.nb-dark #nb-nav a{color:#cbd5e1}
+body.nb-dark .about p,body.nb-dark article p{color:#cbd5e1}
+body.nb-dark .ad-slot{background:rgba(15,23,42,.9);color:#94a3b8;border-color:#334155}
+body.nb-dark section>.sub{color:#a8bdd3;text-shadow:none}
+</style>
+
+<nav id="nb-nav">
+<a href="index.html"><span>🏠</span>الرئيسية</a>
+<a href="pdf.html"><span>📁</span>ملفات PDF</a>
+<a href="index.html#series"><span>🎬</span>السلاسل</a>
+<a href="index.html#articles"><span>📝</span>المقالات</a>
+</nav>
+<button id="nb-dark-btn" type="button" aria-label="الوضع الليلي">🌙</button>
+<script>
+(function(){
+ if(localStorage.getItem('nb-dark')==='1')document.body.classList.add('nb-dark');
+ var b=document.getElementById('nb-dark-btn');
+ function icon(){b.textContent=document.body.classList.contains('nb-dark')?'☀️':'🌙';}
+ icon();
+ b.onclick=function(){document.body.classList.toggle('nb-dark');localStorage.setItem('nb-dark',document.body.classList.contains('nb-dark')?'1':'0');icon();};
+ var els=document.querySelectorAll('.series-card,.pdf-card,.article-card,.social,.episode');
+ els.forEach(function(e){e.classList.add('nb-anim');});
+ if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('nb-in');io.unobserve(en.target);}});},{threshold:.08});
+  els.forEach(function(e){io.observe(e);});
+ }else{els.forEach(function(e){e.classList.add('nb-in');});}
+})();
+</script>
 </body>
 </html>
