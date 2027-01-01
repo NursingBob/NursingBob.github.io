@@ -118,7 +118,10 @@ a.soc-yt{background:#FF0000}
 #nb-nav a{flex:1;text-align:center;padding:9px 2px 7px;color:#334155;font-weight:800;font-size:.82rem;text-decoration:none}
 #nb-nav a span{display:block;font-size:1.25rem;line-height:1.2}
 body{padding-bottom:74px}
-#nb-dark-btn{position:fixed;top:14px;left:14px;z-index:61;width:48px;height:48px;border-radius:50%;border:2px solid rgba(255,255,255,.8);background:rgba(12,74,110,.92);color:#fff;font-size:1.3rem;cursor:pointer;box-shadow:0 4px 14px rgba(15,23,42,.3)}
+#nb-dark-btn{position:fixed;top:14px;left:14px;z-index:61;display:flex;align-items:center;gap:8px;padding:7px 14px 7px 8px;border-radius:999px;border:2px solid rgba(255,255,255,.85);background:linear-gradient(135deg,#1e1b4b,#312e81 55%,#4c1d95);color:#fff;font-family:inherit;font-weight:900;font-size:.92rem;cursor:pointer;box-shadow:0 6px 18px rgba(30,27,75,.45);transition:all .3s ease}
+#nb-dark-btn .nb-knob{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#fde68a,#f59e0b);display:flex;align-items:center;justify-content:center;font-size:1.05rem;box-shadow:0 2px 8px rgba(245,158,11,.6);transition:transform .3s ease}
+body.nb-dark #nb-dark-btn{background:linear-gradient(135deg,#f59e0b,#f97316 55%,#ea580c);box-shadow:0 6px 18px rgba(249,115,22,.45)}
+body.nb-dark #nb-dark-btn .nb-knob{background:linear-gradient(135deg,#1e293b,#0f172a);transform:rotate(360deg)}
 body.nb-dark{--ink:#e2e8f0;--muted:#a8bdd3;--bg:#0b1220;--card:rgba(15,23,42,.94);--brand:#38bdf8;color:#e2e8f0;background:#0b1220}
 body.nb-dark::after{background:linear-gradient(180deg,rgba(2,6,23,.82),rgba(2,6,23,.9))!important}
 body.nb-dark #nb-nav{background:rgba(15,23,42,.96);border-top-color:#1e293b}
@@ -134,12 +137,12 @@ body.nb-dark section>.sub{color:#a8bdd3;text-shadow:none}
 <a href="../index.html#series"><span>🎬</span>السلاسل</a>
 <a href="../index.html#articles"><span>📝</span>المقالات</a>
 </nav>
-<button id="nb-dark-btn" type="button" aria-label="الوضع الليلي">🌙</button>
+<button id="nb-dark-btn" type="button" aria-label="الوضع الليلي"><span class="nb-knob">🌙</span><span class="nb-dark-label">ليلي</span></button>
 <script>
 (function(){
  if(localStorage.getItem('nb-dark')==='1')document.body.classList.add('nb-dark');
  var b=document.getElementById('nb-dark-btn');
- function icon(){b.textContent=document.body.classList.contains('nb-dark')?'☀️':'🌙';}
+ function icon(){var d=document.body.classList.contains('nb-dark');b.querySelector('.nb-knob').textContent=d?'☀️':'🌙';b.querySelector('.nb-dark-label').textContent=d?'نهاري':'ليلي';}
  icon();
  b.onclick=function(){document.body.classList.toggle('nb-dark');localStorage.setItem('nb-dark',document.body.classList.contains('nb-dark')?'1':'0');icon();};
  var els=document.querySelectorAll('.series-card,.pdf-card,.article-card,.social,.episode');
