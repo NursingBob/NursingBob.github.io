@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مقالات شرح — NursingBob</title>
+<meta name="description" content="مقالات شرح تمريضية بسيطة من NursingBob في العناية المركزة والطوارئ ومكافحة العدوى.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0f172a;--muted:#475569;--bg:#f1f5f9;--card:#fff;--brand:#0369a1;--brand2:#0e7490;--radius:18px}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+a{text-decoration:none}
+.wrap{max-width:880px;margin:0 auto;padding:18px 14px 40px}
+.top{background:linear-gradient(135deg,#0c4a6e,#0369a1 55%,#0e7490);color:#fff;border-radius:22px;padding:28px 20px;text-align:center}
+.top .brand{font-weight:800;font-size:1.15rem}
+.top h1{font-size:1.9rem;line-height:1.4;margin-top:8px}
+.top p{opacity:.95;margin-top:6px}
+.back-btn{display:inline-block;margin:16px 0 0;background:var(--card);color:var(--brand);border:2px solid var(--brand);font-weight:800;padding:8px 18px;border-radius:999px}
+section{margin-top:30px}
+section>h2{font-size:1.45rem;margin-bottom:4px}
+section>.sub{color:var(--muted);margin-bottom:14px}
+.pdf-grid{display:grid;grid-template-columns:1fr;gap:14px}
+.pdf-card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 3px 12px rgba(15,23,42,.10)}
+.pdf-top{color:#fff;padding:18px;display:flex;align-items:center;gap:12px}
+.pdf-emoji{font-size:2.2rem}
+.pdf-en{font-weight:800;letter-spacing:1px}
+.pdf-body{padding:16px 18px 18px}
+.pdf-body h3{font-size:1.15rem}
+.pdf-body p{color:var(--muted);margin:4px 0 14px}
+.pdf-actions{display:flex;gap:10px}
+.pdf-btn{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;min-height:52px;padding:11px 8px;border-radius:999px;color:#fff;font-weight:800;font-size:1.05rem;line-height:1.3;text-align:center;white-space:nowrap;box-shadow:0 4px 12px rgba(15,23,42,.18)}
+.view-btn{background:linear-gradient(135deg,#0284c7,#0369a1)}
+.dl-btn{background:linear-gradient(135deg,#16a34a,#15803d)}
+.ad-slot{margin:26px 0;border:2px dashed #cbd5e1;border-radius:14px;padding:22px 12px;text-align:center;color:#94a3b8;background:#f8fafc;font-size:.9rem}
+footer{margin-top:36px;background:#0c4a6e;color:#e0f2fe;text-align:center;padding:26px 16px;border-radius:22px}
+footer .f-name{font-size:1.3rem;font-weight:800;color:#fff}
+footer nav{display:flex;gap:18px;justify-content:center;margin:12px 0;flex-wrap:wrap}
+footer nav a{color:#bae6fd;font-weight:700}
+@media(min-width:640px){.pdf-grid{grid-template-columns:1fr 1fr}.top h1{font-size:2.3rem}}
+
+/* ICU-BG: blurred ICU photo background with light medical overlay */
+:root{--card:rgba(255,255,255,.94)}
+body{background:#dbeafe}
+body::before{content:"";position:fixed;inset:-24px;z-index:-2;background:url("icu-bg.svg") center/cover no-repeat;transform:scale(1.04)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(240,249,255,.76),rgba(224,242,254,.85) 55%,rgba(204,251,241,.88));pointer-events:none}
+.social,.pdf-card,.episode,.about,.article-card,article,.related,.ad-slot{}
+.ad-slot{background:rgba(248,250,252,.88);color:#64748b;border-color:rgba(100,116,139,.45)}
+section>h2{text-shadow:0 1px 0 rgba(255,255,255,.75)}
+section>.sub{color:#334155;text-shadow:0 1px 0 rgba(255,255,255,.75)}
+.top,footer{background:linear-gradient(135deg,rgba(12,74,110,.95),rgba(3,105,161,.93) 55%,rgba(14,116,144,.93))}
+
+/* SOCIAL-COLORS: ICU header background + official social button colors */
+.top{background:linear-gradient(135deg,rgba(8,47,73,.74),rgba(3,105,161,.64) 55%,rgba(14,116,144,.70)),url("icu-bg.svg") center/cover no-repeat;text-shadow:0 1px 6px rgba(8,47,73,.55)}
+a.soc-pill{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;color:#fff!important;font-weight:800;text-decoration:none;margin:4px 2px;box-shadow:0 4px 14px rgba(15,23,42,.22);min-height:48px}
+footer nav a.footer-box{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:14px;color:#fff!important;font-weight:900;font-size:1.05rem;text-decoration:none;border:2px solid rgba(255,255,255,.75);margin:5px 3px;text-shadow:0 1px 3px rgba(0,0,0,.35)}
+footer nav a.footer-box.footer-privacy{background:linear-gradient(135deg,#8b5cf6,#6d28d9 55%,#4c1d95)!important;background-color:#6d28d9!important;box-shadow:0 6px 18px rgba(109,40,217,.55)}
+footer nav a.footer-box.footer-contact{background:linear-gradient(135deg,#f97316,#ea580c 55%,#9a3412)!important;background-color:#ea580c!important;box-shadow:0 6px 18px rgba(234,88,12,.55)}
+footer nav a.footer-box.footer-about{background:linear-gradient(135deg,#06b6d4,#0284c7 55%,#075985)!important;background-color:#0284c7!important;box-shadow:0 6px 18px rgba(2,132,199,.55)}
+a.soc-fb{background:#1877F2}
+a.soc-tt{background:linear-gradient(120deg,#25F4EE 0,#000 22%,#000 78%,#FE2C55 100%)}
+a.soc-yt{background:#FF0000}
+</style>
+<meta name="google-adsense-account" content="ca-pub-4157593172526991">
+<script>window.addEventListener('load',function(){var s=document.createElement('script');s.async=true;s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4157593172526991';s.crossOrigin='anonymous';document.head.appendChild(s);});</script>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="dns-prefetch" href="https://drive.google.com">
+
+<style id="nb-sections">
+#pdf-interview{background:linear-gradient(160deg,rgba(255,237,213,.95),rgba(254,215,170,.92));border:3px solid #f97316;border-radius:24px;padding:20px 16px 22px;box-shadow:0 8px 24px rgba(249,115,22,.25)}
+#pdf-interview>h2{color:#9a3412}
+#pdf-pics{background:linear-gradient(160deg,rgba(204,251,241,.95),rgba(165,243,252,.92));border:3px solid #0891b2;border-radius:24px;padding:20px 16px 22px;box-shadow:0 8px 24px rgba(8,145,178,.25)}
+#pdf-pics>h2{color:#155e75}
+body.nb-dark #pdf-interview{background:linear-gradient(160deg,rgba(67,20,7,.92),rgba(124,45,18,.88))}
+body.nb-dark #pdf-interview>h2{color:#fdba74}
+body.nb-dark #pdf-pics{background:linear-gradient(160deg,rgba(8,47,73,.92),rgba(21,94,117,.88))}
+body.nb-dark #pdf-pics>h2{color:#67e8f9}
+</style>
+</head>
+<body>
+<style>.articles-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.article-card{border-radius:var(--radius);padding:16px 18px;color:var(--ink);display:block;background-size:cover;background-position:center;border:2px solid rgba(255,255,255,.8);box-shadow:0 4px 14px rgba(15,23,42,.18)}
+.article-card h3{font-size:1.08rem;line-height:1.55;color:#0f172a;text-shadow:0 1px 0 rgba(255,255,255,.9),0 0 8px rgba(255,255,255,.65)}
+.article-card p{margin-top:4px;font-size:.95rem;color:#1e293b;font-weight:700;text-shadow:0 1px 0 rgba(255,255,255,.9),0 0 8px rgba(255,255,255,.65)}
+.bg-ventilator{background-image:linear-gradient(135deg,rgba(2,132,199,.40),rgba(125,211,252,.25)),url('article-bg/ventilator.jpg');border-color:#0284c7;box-shadow:0 4px 14px rgba(2,132,199,.35)}
+.bg-abg{background-image:linear-gradient(135deg,rgba(153,27,27,.40),rgba(252,165,165,.25)),url('article-bg/abg.jpg');border-color:#991b1b;box-shadow:0 4px 14px rgba(153,27,27,.35)}
+.bg-ecg{background-image:linear-gradient(135deg,rgba(190,24,93,.40),rgba(249,168,212,.25)),url('article-bg/ecg.jpg');border-color:#be185d;box-shadow:0 4px 14px rgba(190,24,93,.35)}
+.bg-defibrillation{background-image:linear-gradient(135deg,rgba(217,119,6,.40),rgba(253,224,71,.25)),url('article-bg/defibrillation.jpg');border-color:#d97706;box-shadow:0 4px 14px rgba(217,119,6,.35)}
+.bg-gcs{background-image:linear-gradient(135deg,rgba(109,40,217,.40),rgba(196,181,253,.25)),url('article-bg/gcs.jpg');border-color:#6d28d9;box-shadow:0 4px 14px rgba(109,40,217,.35)}
+.bg-pressure-ulcer{background-image:linear-gradient(135deg,rgba(194,65,12,.40),rgba(253,186,116,.25)),url('article-bg/pressure-ulcer.jpg');border-color:#c2410c;box-shadow:0 4px 14px rgba(194,65,12,.35)}
+.bg-hyperkalemia{background-image:linear-gradient(135deg,rgba(202,138,4,.40),rgba(254,240,138,.25)),url('article-bg/hyperkalemia.jpg');border-color:#ca8a04;box-shadow:0 4px 14px rgba(202,138,4,.35)}
+.bg-hand-hygiene{background-image:linear-gradient(135deg,rgba(22,163,74,.40),rgba(134,239,172,.25)),url('article-bg/hand-hygiene.jpg');border-color:#16a34a;box-shadow:0 4px 14px rgba(22,163,74,.35)}
+.bg-bls{background-image:linear-gradient(135deg,rgba(220,38,38,.40),rgba(254,202,202,.25)),url('article-bg/bls.jpg');border-color:#dc2626;box-shadow:0 4px 14px rgba(220,38,38,.35)}
+.bg-suctioning{background-image:linear-gradient(135deg,rgba(13,148,136,.40),rgba(94,234,212,.25)),url('article-bg/suctioning.jpg');border-color:#0d9488;box-shadow:0 4px 14px rgba(13,148,136,.35)}
+.articles-grid{grid-template-columns:1fr 1fr}
+.article-card,article,.related,.ad-slot{}
+.article-card,.social{transition:transform .18s ease,box-shadow .18s ease}
+.article-card:active,.social:active{transform:scale(.98)}
+.article-card:hover{transform:translateY(-3px)}
+.article-card,.social,.episode');
+ els.forEach(function(e){e.classList.add('nb-anim');}
+.article-card{display:block;color:var(--ink);text-decoration:none;padding:18px;border-radius:var(--radius);box-shadow:0 3px 12px rgba(15,23,42,.10);margin-bottom:12px}
+.article-card h3{margin-bottom:6px} .article-card p{color:var(--muted)}
+body.nb-dark .article-card{color:#e2e8f0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="brand">NursingBob — نيرسنج بوب</div>
+  <h1>📝 مقالات شرح</h1>
+  <p>10 مقالات تعليمية مكتوبة ببساطة، بقلم RN. Mohamed Abdeldayem</p>
+</header>
+<a class="back-btn" href="index.html">⬅️ رجوع للصفحة الرئيسية</a>
+  <section id="articles">
+    <h2>📝 مقالات شرح</h2>
+    <p class="sub">مقالات تعليمية مكتوبة ببساطة في العناية المركزة والطوارئ ومكافحة العدوى، بقلم RN. Mohamed Abdeldayem.</p>
+    <div class="articles-grid">
+<a class="article-card bg-ventilator" href="articles/mechanical-ventilator-basics.html"><h3>🫁 أساسيات جهاز التنفس الصناعي Mechanical Ventilator</h3><p>شرح عملي بسيط لأساسيات جهاز التنفس الصناعي: ليه بنستخدمه، أهم الإعدادات، الإنذارات، ودور التمريض اليومي مع المريض.</p></a>
+<a class="article-card bg-abg" href="articles/abg-interpretation.html"><h3>🩸 قراءة غازات الدم ABG خطوة بخطوة</h3><p>طريقة مرتبة وبسيطة لقراءة تحليل غازات الدم الشرياني ABG: الأكسجين، الحموضة، السبب تنفسي ولا أيضي، والتعويض.</p></a>
+<a class="article-card bg-ecg" href="articles/ecg-basics.html"><h3>🫀 أساسيات رسم القلب ECG للمبتدئين</h3><p>مدخل عملي لرسم القلب: تركيب الأقطاب، ورقة الرسم، حساب النبض، والقراءة المنظمة خطوة بخطوة من غير لخبطة.</p></a>
+<a class="article-card bg-defibrillation" href="articles/cardioversion-vs-defibrillation.html"><h3>⚡ الفرق بين Cardioversion وDefibrillation</h3><p>إمتى بنستخدم الصدمة المتزامنة وإمتى غير المتزامنة، ودور التمريض في تجهيز المريض وجهاز الصدمات بأمان.</p></a>
+<a class="article-card bg-gcs" href="articles/gcs-assessment.html"><h3>🩺 تقييم الوعي بمقياس GCS</h3><p>شرح مقياس جلاسجو للوعي بمكوناته الثلاثة، وطريقة التسجيل الصح، وأهمية متابعة التغير مع الوقت.</p></a>
+<a class="article-card bg-pressure-ulcer" href="articles/pressure-ulcer-prevention.html"><h3>🛏️ الوقاية من قرح الفراش Pressure Ulcer</h3><p>إزاي تمنع قرح الفراش قبل ما تحصل: عوامل الخطر، تقييم الجلد، التقليب، والتغذية، ودور التمريض اليومي.</p></a>
+<a class="article-card bg-hyperkalemia" href="articles/hyperkalemia-nursing.html"><h3>🍌 ارتفاع البوتاسيوم Hyperkalemia: العلامات ودور التمريض</h3><p>ليه ارتفاع البوتاسيوم خطير على القلب، أهم أسبابه وعلاماته وتغيرات رسم القلب، ودور التمريض في الاكتشاف والمتابعة.</p></a>
+<a class="article-card bg-hand-hygiene" href="articles/infection-control-hand-hygiene.html"><h3>🧼 مكافحة العدوى وغسل الإيدين في المستشفى</h3><p>اللحظات الخمس لغسل الإيدين، الفرق بين المية والصابون والكحول، والاحتياطات القياسية اللي تحمي المريض والفريق.</p></a>
+<a class="article-card bg-bls" href="articles/bls-basics.html"><h3>🚨 خطوات الإنعاش القلبي الأساسي BLS</h3><p>خطوات الإنعاش القلبي الرئوي للبالغين بترتيب واضح: التأكد من الاستجابة، طلب المساعدة، الضغطات، وجهاز AED.</p></a>
+<a class="article-card bg-suctioning" href="articles/suctioning-ventilator-patient.html"><h3>🫁 الشفط الصح لمريض جهاز التنفس الصناعي Suctioning</h3><p>إمتى نشفط وإزاي بأمان: التجهيز، التعقيم، مدة الشفط، ومراقبة المريض قبل وأثناء وبعد الإجراء.</p></a>
+    </div>
+  </section>
+<footer>
+  <div class="f-name">NursingBob — نيرسنج بوب</div>
+  <nav><a class="footer-box footer-about" href="about.html">عن NursingBob</a><a class="footer-box footer-privacy" href="privacy.html">سياسة الخصوصية</a><a class="footer-box footer-contact" href="contact.html">تواصل معانا</a></nav>
+</footer>
+</div>
+<nav id="nb-nav">
+<a href="index.html"><span>🏠</span>الرئيسية</a>
+<a href="pdf.html"><span>📁</span>ملفات PDF</a>
+<a href="index.html#series"><span>🎬</span>السلاسل</a>
+<a href="articles.html"><span>📝</span>المقالات</a>
+</nav>
+<button id="nb-dark-btn" type="button" aria-label="الوضع الليلي"><span class="nb-knob">🌙</span><span class="nb-dark-label">ليلي</span></button>
+<script>
+(function(){
+ if(localStorage.getItem('nb-dark')==='1')document.body.classList.add('nb-dark');
+ var b=document.getElementById('nb-dark-btn');
+ function icon(){var d=document.body.classList.contains('nb-dark');b.querySelector('.nb-knob').textContent=d?'☀️':'🌙';b.querySelector('.nb-dark-label').textContent=d?'نهاري':'ليلي';}
+ icon();
+ b.onclick=function(){document.body.classList.toggle('nb-dark');localStorage.setItem('nb-dark',document.body.classList.contains('nb-dark')?'1':'0');icon();};
+ var els=document.querySelectorAll('.series-card,.pdf-card,.article-card,.social,.episode');
+ els.forEach(function(e){e.classList.add('nb-anim');});
+ if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('nb-in');io.unobserve(en.target);}});},{threshold:.08});
+  els.forEach(function(e){io.observe(e);});
+ }else{els.forEach(function(e){e.classList.add('nb-in');});}
+})();
+</script>
+</body>
+</html>
